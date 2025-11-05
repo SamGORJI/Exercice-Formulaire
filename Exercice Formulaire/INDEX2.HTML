@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaires HTML5</title>
+</head>
+<body>
+
+<main>
+
+    <form method="get" action="http://www.afpa.fr">
+        
+        <fieldset>
+            <legend>Vos informations</legend>
+            <p>
+                <label for="nom">Entrez votre nom :</label>
+                <input type="text" name="le_nom" id="nom" required />
+            </p>
+            <p>
+                <label for="mail">Entrez votre e-mail :</label>
+                <input type="email" name="email" id="mail" />
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Quel micro-ordinateur utilisez-vous ?</legend>
+            
+            <p>
+                <input type="checkbox" name="micro" value="Pc" id="micro_pc" />
+                <label for="micro_pc">PC</label>
+            </p>
+            <p>
+                <input type="checkbox" name="micro" value="Mac" id="micro_mac" />
+                <label for="micro_mac">Mac</label>
+            </p>
+            <p>
+                <input type="checkbox" name="micro" value="Unix" id="micro_unix" />
+                <label for="micro_unix">Station Unix</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Média de distribution ?</legend>
+            <p>
+                <input type="radio" name="media" value="Cd" checked="checked" id="media_cd" />
+                <label for="media_cd">CD-ROM</label>
+            </p>
+            <p>
+                <input type="radio" name="media" value="Dk" id="media_dk" />
+                <label for="media_dk">Disquette</label>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Validez</button>
+        </p>
+    
+    </form>
+</main>
+
+</body>
+</html>
